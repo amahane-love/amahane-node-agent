@@ -21,6 +21,8 @@ jobs:
         with:
           go-version-file: go.mod
           cache: false
+      - name: Test node agent
+        run: go test ./...
       - name: Build node agent
         env:
           TARGET_GOARCH: ${{ matrix.goarch }}
